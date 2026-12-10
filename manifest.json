@@ -1,0 +1,11 @@
+{
+  "id": "mewrm.cloud",
+  "name": "Cloud",
+  "name_ru": "Облако",
+  "version": "1.0.0",
+  "author": "mewrm",
+  "description": "A white cloud with a glow in your margy t colour at the end of the settings: your TikTok time (today, week, hours), an optional self-control cloud that rises when your time is up (OFF until you switch it on), and an assistant that answers questions and suggests what to type into the TikTok search (needs your own AI key, works without it as a search helper). Follows your margy t style, works with SafeNet (light mode, error notes, open from SafeNet). Works with margy t 2.4.1 and 2.5.x.",
+  "description_ru": "Белое облачко с подсветкой в цвет твоего margy t в конце настроек: твоё время в TikTok (сегодня, неделя, часы), необязательный самоконтроль, когда по достижении лимита снизу выплывает облачко (выключен, пока сам не включишь), и помощник, который отвечает на вопросы и подсказывает, что вписать в поиск TikTok (нужен твой ключ ИИ; без него работает как помощник по поиску). Подстраивается под стиль margy t, дружит с SafeNet (лёгкий режим, записи об ошибках, открытие из SafeNet). Для margy t 2.4.1 и 2.5.x.",
+  "entry": "cat.mewrm.cloud.Cloud",
+  "min_api": 1
+}
